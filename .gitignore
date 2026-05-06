@@ -1,0 +1,16 @@
+# Login session — NEVER commit (contains auth cookies)
+browser_data/
+
+# Student data — privacy / FERPA
+downloaded.txt
+skipped.txt
+probe_report.json
+probe_screenshot.png
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
